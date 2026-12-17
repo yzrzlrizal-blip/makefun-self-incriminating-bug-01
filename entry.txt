@@ -1,0 +1,1 @@
+BUG: Photo app is full of 4,000 screenshots of my lock screen, taken while trying to turn the volume up
